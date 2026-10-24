@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --font-conthrax: var(--font-conthrax);
+}
+
+@theme {
+  --font-conthrax: var(--font-conthrax);
+  --font-afacad: var(--font-afacad);
+}
