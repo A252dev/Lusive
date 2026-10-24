@@ -26,7 +26,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${conthrax.variable} ${afacad.variable}`}>
-      <body>
+      <body className="bg-[#070D22]">
         <Header />
 
         <main>{children}</main>
