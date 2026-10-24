@@ -1,8 +1,6 @@
 import Image from "next/image"
 import logo from "@/public/img/logo.webp"
 import Link from "next/link"
-import cart from "@/public/img/cart.svg"
-import dashboard from "@/public/img/dashboard.svg"
 import DashboardIcon from "../icons/DashboardIcon"
 import CartIcon from "../icons/CartIcon"
 
