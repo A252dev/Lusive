@@ -4,6 +4,7 @@ import Header from "../components/layout/Header"
 import localFont from "next/font/local"
 import { Afacad } from "next/font/google"
 import Footer from "../components/layout/Footer"
+import Hero from "../components/ui/Hero"
 
 export const metadata: Metadata = {
   title: "Lusive",

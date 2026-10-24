@@ -8,7 +8,7 @@ import Navbar from "../ui/NavBar"
 export default async function Header() {
   return (
     <>
-      <header className="flex mx-auto max-w-[60%] py-8 justify-between">
+      <header className="flex mx-auto max-w-[60%] py-8 justify-center">
         <div className="flex items-center">
           <Image src={logo} alt="Logo" width={54} height={36} />
           <Link href="/" className="text-white font-conthrax text-4xl mx-4">
