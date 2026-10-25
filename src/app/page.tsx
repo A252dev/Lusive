@@ -1,5 +1,6 @@
 import InfoSection from "../components/pages/main/InfoSection"
 import ProductsSection from "../components/pages/main/ProductsSection"
+import ReviewSection from "../components/pages/main/ReviewSection"
 import WelcomeSection from "../components/pages/main/WelcomeSection"
 
 export default function Home() {
@@ -8,6 +9,7 @@ export default function Home() {
       <WelcomeSection />
       <ProductsSection />
       <InfoSection />
+      <ReviewSection />
     </div>
   )
 }
