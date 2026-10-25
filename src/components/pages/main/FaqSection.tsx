@@ -66,7 +66,7 @@ export default function FaqSection() {
             <p className="text-white text-[21px]">
               Our customer support is available 24/7
             </p>
-            <p className="text-white opacity-60 text-[20px] font-medium">
+            <p className="text-white text-[17px] font-medium">
               Average answer time:{" "}
               <span className="text-[#0085FF]">10 minutes</span>
             </p>
