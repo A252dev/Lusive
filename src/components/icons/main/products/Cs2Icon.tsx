@@ -13,7 +13,7 @@ export default async function Cs2Icon(props: { className: string }) {
           <rect width="466" height="198"></rect>
         </clipPath>
       </defs>
-      <g clip-path="url(#_clipPath_uQbl1D2NzSbJgKjIF5NsNIst79bLumAV)">
+      <g clipPath="url(#_clipPath_uQbl1D2NzSbJgKjIF5NsNIst79bLumAV)">
         <path
           d=" M 61.416 88.336 L 47.504 81.764 L 152.958 81.764 C 157.279 81.764 161.183 79.189 162.88 75.219 L 171.767 54.423 L 69.347 54.411 C 52.112 54.411 36.531 64.651 29.712 80.463 L 1.747 146.085 C -4.31 160.302 6.13 176.083 21.599 176.083 L 112.65 176.083 C 116.972 176.083 120.876 173.507 122.573 169.538 L 131.625 148.359 L 35.792 148.359 L 61.416 88.34 L 61.416 88.336 L 61.416 88.336 Z "
           fill="currentColor"

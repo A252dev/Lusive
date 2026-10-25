@@ -13,7 +13,7 @@ export default async function ValorantIcon(props: { className: string }) {
           <rect width="216.4" height="177.8"></rect>
         </clipPath>
       </defs>
-      <g clip-path="url(#_clipPath_snd6zlr1jsC99PkQyUrRoFfmpglvlnWF)">
+      <g clipPath="url(#_clipPath_snd6zlr1jsC99PkQyUrRoFfmpglvlnWF)">
         <path
           d=" M 0.685 0.216 C 2.017 -0.578 2.866 1.027 3.585 1.872 C 49.83 59.725 96.129 117.536 142.369 175.389 C 143.319 176.212 142.6 177.973 141.318 177.784 C 119.177 177.809 97.032 177.793 74.891 177.793 C 73.118 177.814 71.42 176.931 70.331 175.548 C 47.358 146.847 24.398 118.133 1.425 89.427 C 0.45 88.267 -0.055 86.766 0.008 85.257 C 0.008 57.527 0.017 29.792 0 2.061 C 0.013 1.405 -0.013 0.556 0.685 0.216 Z "
           fill="currentColor"

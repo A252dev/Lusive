@@ -11,22 +11,22 @@ export default async function MinecraftIcon(props: { className: string }) {
       <polygon
         fill="none"
         stroke="currentColor"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         points="40.9004 14.2733 40.8452 33.7266 24.0274 43.5 24.0826 24.0467 40.9004 14.2733"
       ></polygon>
       <polygon
         fill="none"
         stroke="currentColor"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         points="24.0826 24.0467 24.0274 43.5 7.0996 33.7267 7.1548 14.2734 24.0826 24.0467"
       ></polygon>
       <polygon
         fill="none"
         stroke="currentColor"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         points="40.9004 14.2733 24.0826 24.0467 7.1548 14.2734 23.9726 4.5 40.9004 14.2733"
       ></polygon>
     </svg>

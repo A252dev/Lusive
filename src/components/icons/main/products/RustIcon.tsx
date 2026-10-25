@@ -13,7 +13,7 @@ export default async function RustIcon(props: { className: string }) {
           <rect width="800" height="800"></rect>
         </clipPath>
       </defs>
-      <g clip-path="url(#_clipPath_CBvz10PB8OI6noJ5aGjSkZYNHIDcdWAV)">
+      <g clipPath="url(#_clipPath_CBvz10PB8OI6noJ5aGjSkZYNHIDcdWAV)">
         <rect
           x="385.229"
           y="385.23"

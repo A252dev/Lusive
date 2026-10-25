@@ -13,7 +13,7 @@ export default async function FivemIcon(props: { className: string }) {
           <rect width="38" height="42"></rect>
         </clipPath>
       </defs>
-      <g clip-path="url(#_clipPath_BAzcIs4sNYKBPKsfFQGip2yw4Z6wuiCY)">
+      <g clipPath="url(#_clipPath_BAzcIs4sNYKBPKsfFQGip2yw4Z6wuiCY)">
         <path
           d=" M 0 42 L 4 31 L 16 19 L 10 42 L 0 42 Z "
           fill="currentColor"

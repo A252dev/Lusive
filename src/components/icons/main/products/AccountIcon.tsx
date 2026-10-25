@@ -5,7 +5,7 @@ export default async function AccountIcon(props: { className: string }) {
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 24 24"
     >
-      <g fill="none" stroke="currentColor" stroke-width="1.5">
+      <g fill="none" stroke="currentColor" strokeWidth="1.5">
         <circle cx="9" cy="9" r="2"></circle>
         <path d="M13 15c0 1.105 0 2-4 2s-4-.895-4-2s1.79-2 4-2s4 .895 4 2Z"></path>
         <path
