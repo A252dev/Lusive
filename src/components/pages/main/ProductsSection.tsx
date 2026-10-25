@@ -158,7 +158,7 @@ export default async function ProductsSection() {
 
   return (
     <>
-      <section className="flex flex-col my-25">
+      <section className="flex flex-col my-25 max-w-[60%] mx-auto">
         <div className="text-center mb-2">
           <h5 className="text-[#1EB5FF] text-[18px]">Featured Categories</h5>
           <h4 className="text-white my-2 text-3xl font-semibold">

@@ -13,7 +13,7 @@ export default async function WelcomeSection() {
   return (
     <>
       <Hero />
-      <div className="flex flex-col">
+      <div className="flex flex-col max-w-[60%] mx-auto">
         <section className="flex justify-between w-full">
           <div className="flex flex-col">
             <h4 className="text-white text-5xl leading-16 font-[550]">
