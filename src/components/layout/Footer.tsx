@@ -18,7 +18,14 @@ export default async function Footer() {
               &copy; 2026 Lusive. All rights reserved.
             </p>
             <p className="text-[#A1A1AA] text-[11px] opacity-50">
-              Powered by <span className="underline">A252dev</span>
+              Powered by{" "}
+              <Link
+                className="underline"
+                href="https://github.com/a252dev"
+                target="_blank"
+              >
+                A252dev
+              </Link>
             </p>
           </section>
 

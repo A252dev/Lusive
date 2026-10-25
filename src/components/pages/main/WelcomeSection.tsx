@@ -33,6 +33,7 @@ export default async function WelcomeSection() {
               <Link
                 className="bg-[#0085ff80] border border-[#0085ff] flex items-center text-white text-[14px] py-2 px-4 rounded-2xl hover:bg-[#0865c5] duration-150"
                 href="/dashboard"
+                target="_blank"
               >
                 <DiscordIcon />
                 Join our Discord
