@@ -44,7 +44,7 @@ export default function FaqSection() {
 
   return (
     <>
-      <section className="flex max-w-[60%] mx-auto justify-between">
+      <section className="flex max-w-[60%] mx-auto justify-between mb-15">
         <div>
           <div className="text-start mb-2">
             <h5 className="text-[#1EB5FF] text-[18px]">Customer Reviews</h5>
@@ -76,6 +76,7 @@ export default function FaqSection() {
               <Link
                 className="border border-[#0085FF] flex items-center text-[#0085ff] text-[14px] py-2 px-4 rounded-2xl hover:bg-[#0085ff] hover:text-white duration-150"
                 href="/discord"
+                target="_blank"
               >
                 <DiscordIcon />
                 Support Server
@@ -83,6 +84,7 @@ export default function FaqSection() {
               <Link
                 className="border border-[#0085ff] flex items-center text-[#0085ff] text-[14px] py-2 px-4 rounded-2xl mx-5 hover:bg-[#0085ff] hover:text-white duration-150"
                 href="/telegram"
+                target="_blank"
               >
                 <TelegramIcon />
                 Telegram Support
