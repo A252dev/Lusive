@@ -7,6 +7,7 @@ interface IReview {
   text: string
   author: string
   timestamp: string
+  grade: string
 }
 ;[]
 
@@ -14,58 +15,68 @@ export default function ReviewSection() {
   const reviews: IReview[] = [
     {
       id: 0,
-      text: "0",
-      author: "0",
-      timestamp: "17 hours ago",
+      text: "Хороший магазин. Не работает нихуя",
+      author: "Lucik",
+      timestamp: "1 hour ago",
+      grade: "★★★★",
     },
     {
       id: 1,
-      text: "1",
-      author: "1",
-      timestamp: "17 hours ago",
+      text: "Все круто. Спасибо большой",
+      author: "Jezik",
+      timestamp: "4 hours ago",
+      grade: "★★★★★",
     },
     {
       id: 2,
-      text: "2",
-      author: "2",
-      timestamp: "17 hours ago",
+      text: "Взял КС и не пожалел",
+      author: "Osm@n",
+      timestamp: "4 hours ago",
+      grade: "★★★★★",
     },
     {
       id: 3,
-      text: "3",
-      author: "3",
-      timestamp: "17 hours ago",
+      text: "3.14dor. Нихуя не работает",
+      author: "Ivan",
+      timestamp: "3 hours ago",
+      grade: "★",
     },
     {
       id: 4,
-      text: "4",
-      author: "4",
-      timestamp: "17 hours ago",
+      text: "ТЫ АХУЕЛ БЛЯТЬ?",
+      author: "Lusiv",
+      timestamp: "5 hours ago",
+      grade: "★",
     },
     {
       id: 5,
-      text: "5",
-      author: "5",
-      timestamp: "17 hours ago",
+      text: "Как скачать?",
+      author: "Kacper",
+      timestamp: "5 hours ago",
+      grade: "★★",
     },
     {
       id: 6,
-      text: "6",
-      author: "6",
-      timestamp: "17 hours ago",
+      text: "The best shop in the all world!",
+      author: "4epushka",
+      timestamp: "4 hours ago",
+      grade: "★★★★★",
     },
     {
       id: 7,
-      text: "7",
-      author: "7",
-      timestamp: "17 hours ago",
+      text: "Ja pierdole jaki fajny sklep",
+      author: "Oskar",
+      timestamp: "5 hours ago",
+      grade: "★★★★★",
     },
   ]
 
   function ReviewCard(props: { review: IReview }) {
     return (
       <div className="w-[360px] shrink-0 rounded-xl border border-white/5 bg-[#0b122d] p-5">
-        <div className="mb-2 text-xl tracking-wider text-blue-500">★★★★★</div>
+        <div className="mb-2 text-xl tracking-wider text-blue-500">
+          {props.review.grade}
+        </div>
 
         <p className="mb-5 whitespace-nowrap text-gray-200">
           {props.review.text}
@@ -73,15 +84,13 @@ export default function ReviewSection() {
 
         <div className="flex justify-between text-sm text-gray-400">
           <span>{props.review.author}</span>
-          <span>{props.review.timestamp}</span>
+          <span className="font-medium">{props.review.timestamp}</span>
         </div>
       </div>
     )
   }
 
   function ReviewRow({ reverse = false, duration = 40 }) {
-    const items = reviews
-
     return (
       <div className="overflow-hidden">
         <motion.div
@@ -105,7 +114,18 @@ export default function ReviewSection() {
 
   return (
     <>
-      <section>
+      <section className="my-20">
+        <div className="text-center mb-2">
+          <h5 className="text-[#1EB5FF] text-[18px]">Customer Reviews</h5>
+          <h4 className="text-white my-2 text-3xl font-semibold">
+            Hear from our buyers
+          </h4>
+          <p className="text-[#D4D4D8] text-[18px] mb-5">
+            You don't have to take our word for it. Here's what our customers
+            say.
+          </p>
+        </div>
+
         <section className="relative flex flex-col gap-4 overflow-hidden bg-[#070d22] py-2">
           <ReviewRow duration={45} />
           <ReviewRow reverse duration={55} />
