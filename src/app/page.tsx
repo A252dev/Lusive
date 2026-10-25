@@ -1,3 +1,4 @@
+import FaqSection from "../components/pages/main/FaqSection"
 import InfoSection from "../components/pages/main/InfoSection"
 import ProductsSection from "../components/pages/main/ProductsSection"
 import ReviewSection from "../components/pages/main/ReviewSection"
@@ -10,6 +11,7 @@ export default function Home() {
       <ProductsSection />
       <InfoSection />
       <ReviewSection />
+      <FaqSection />
     </div>
   )
 }

@@ -11,66 +11,66 @@ interface IReview {
 }
 ;[]
 
-export default function ReviewSection() {
-  const reviews: IReview[] = [
-    {
-      id: 0,
-      text: "Хороший магазин. Не работает нихуя",
-      author: "Lucik",
-      timestamp: "1 hour ago",
-      grade: "★★★★",
-    },
-    {
-      id: 1,
-      text: "Все круто. Спасибо большой",
-      author: "Jezik",
-      timestamp: "4 hours ago",
-      grade: "★★★★★",
-    },
-    {
-      id: 2,
-      text: "Взял КС и не пожалел",
-      author: "Osm@n",
-      timestamp: "4 hours ago",
-      grade: "★★★★★",
-    },
-    {
-      id: 3,
-      text: "3.14dor. Нихуя не работает",
-      author: "Ivan",
-      timestamp: "3 hours ago",
-      grade: "★",
-    },
-    {
-      id: 4,
-      text: "ТЫ АХУЕЛ БЛЯТЬ?",
-      author: "Lusiv",
-      timestamp: "5 hours ago",
-      grade: "★",
-    },
-    {
-      id: 5,
-      text: "Как скачать?",
-      author: "Kacper",
-      timestamp: "5 hours ago",
-      grade: "★★",
-    },
-    {
-      id: 6,
-      text: "The best shop in the all world!",
-      author: "4epushka",
-      timestamp: "4 hours ago",
-      grade: "★★★★★",
-    },
-    {
-      id: 7,
-      text: "Ja pierdole jaki fajny sklep",
-      author: "Oskar",
-      timestamp: "5 hours ago",
-      grade: "★★★★★",
-    },
-  ]
+const reviews: IReview[] = [
+  {
+    id: 0,
+    text: "Хороший магазин. Не работает нихуя",
+    author: "Lucik",
+    timestamp: "1 hour ago",
+    grade: "★★★★",
+  },
+  {
+    id: 1,
+    text: "Все круто. Спасибо большой",
+    author: "Jezik",
+    timestamp: "4 hours ago",
+    grade: "★★★★★",
+  },
+  {
+    id: 2,
+    text: "Взял КС и не пожалел",
+    author: "Osm@n",
+    timestamp: "4 hours ago",
+    grade: "★★★★★",
+  },
+  {
+    id: 3,
+    text: "3.14dor. Нихуя не работает",
+    author: "Ivan",
+    timestamp: "3 hours ago",
+    grade: "★★",
+  },
+  {
+    id: 4,
+    text: "ТЫ АХУЕЛ?",
+    author: "Lusiv",
+    timestamp: "5 hours ago",
+    grade: "★★★",
+  },
+  {
+    id: 5,
+    text: "Как скачать?",
+    author: "Kacper",
+    timestamp: "5 hours ago",
+    grade: "★★★",
+  },
+  {
+    id: 6,
+    text: "The best shop in the all world!",
+    author: "4epushka",
+    timestamp: "4 hours ago",
+    grade: "★★★★★",
+  },
+  {
+    id: 7,
+    text: "Ja pierdole jaki fajny sklep",
+    author: "Oskar",
+    timestamp: "5 hours ago",
+    grade: "★★★★★",
+  },
+]
 
+export default function ReviewSection() {
   function ReviewCard(props: { review: IReview }) {
     return (
       <div className="w-[360px] shrink-0 rounded-xl border border-white/5 bg-[#0b122d] p-5">

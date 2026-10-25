@@ -1,4 +1,4 @@
-export default async function DiscordIcon() {
+export default function DiscordIcon() {
   return (
     <>
       <svg
