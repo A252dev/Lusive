@@ -1,6 +1,7 @@
 "use client"
 
 import { motion } from "motion/react"
+import CategoryTitle from "../../ui/CategoryTitle"
 
 interface IReview {
   id: number
@@ -42,7 +43,7 @@ const reviews: IReview[] = [
   },
   {
     id: 4,
-    text: "ТЫ АХУЕЛ?",
+    text: "Ты ахуел?!",
     author: "Lusiv",
     timestamp: "5 hours ago",
     grade: "★★★",
@@ -115,16 +116,12 @@ export default function ReviewSection() {
   return (
     <>
       <section className="my-20">
-        <div className="text-center mb-2">
-          <h5 className="text-[#1EB5FF] text-[18px]">Customer Reviews</h5>
-          <h4 className="text-white my-2 text-3xl font-semibold">
-            Hear from our buyers
-          </h4>
-          <p className="text-[#D4D4D8] text-[18px] mb-5">
-            You don't have to take our word for it. Here's what our customers
-            say.
-          </p>
-        </div>
+        <CategoryTitle
+          title="Customer Reviews"
+          subtitle="Hear from our buyers"
+          description="You don't have to take our word for it. Here's what our customers
+            say."
+        />
 
         <section className="relative flex flex-col gap-4 overflow-hidden bg-[#070d22] py-2">
           <ReviewRow duration={45} />

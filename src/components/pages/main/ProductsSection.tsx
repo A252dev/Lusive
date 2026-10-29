@@ -17,6 +17,7 @@ import SpooferIcon from "../../icons/main/products/SpooferIcon"
 import SupercellIcon from "../../icons/main/products/SupercellIcon"
 import ValorantIcon from "../../icons/main/products/ValorantIcon "
 import VpnIcon from "../../icons/main/products/VpnIcon "
+import CategoryTitle from "../../ui/CategoryTitle"
 
 let categories: {
   id: number
@@ -145,15 +146,11 @@ export default async function ProductsSection() {
   return (
     <>
       <section className="flex flex-col my-25 max-w-[60%] mx-auto">
-        <div className="text-center mb-2">
-          <h5 className="text-[#1EB5FF] text-[18px]">Featured Categories</h5>
-          <h4 className="text-white my-2 text-3xl font-semibold">
-            Explore our products
-          </h4>
-          <p className="text-[#D4D4D8] text-[18px] mb-5">
-            Pick a category to refine your search and find the perfect item.
-          </p>
-        </div>
+        <CategoryTitle
+          title="Featured Categories"
+          subtitle="Explore our products"
+          description="Pick a category to refine your search and find the perfect item."
+        />
 
         <div className="flex gap-6 flex-wrap justify-center">
           {categories.map((category) => (
