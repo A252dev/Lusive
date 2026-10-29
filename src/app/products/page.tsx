@@ -1,6 +1,6 @@
 import ProductList from "@/src/components/pages/products/ProductList"
 import CategoryTitle from "@/src/components/ui/CategoryTitle"
-import ProductsVideo from "@/src/components/ui/ProductsVideo"
+import ProductsVideo from "@/src/components/ui/ProductsImage"
 
 export default async function Products() {
   return (
