@@ -18,7 +18,7 @@ const sections: AgreementSection[] = [
     content: [
       {
         type: "paragraph",
-        text: '1.1. This User Agreement (the "Agreement") governs the use of the Lus​​ive online store at lus​​ive.xyz (the "Service"), operated by the Lus​​ive administration ("we", "us").',
+        text: '1.1. This User Agreement (the "Agreement") governs the use of the Lusive online store at lusive.xyz (the "Service"), operated by the Lusive administration ("we", "us").',
       },
       {
         type: "paragraph",
@@ -60,37 +60,88 @@ const sections: AgreementSection[] = [
     ],
   },
   {
-    title: "3. Orders and delivery",
+    title: "3. Third-party platforms",
     content: [
-      "3.1. Orders are processed after payment has been successfully confirmed by the payment provider.",
-      "3.2. Digital goods are delivered electronically using the delivery method described on the relevant product page.",
-      "3.3. You are responsible for providing a valid email address and ensuring that you can access the delivery information.",
-      "3.4. If you do not receive your order, contact our support team before placing another order for the same product.",
+      {
+        type: "paragraph",
+        text: "3.1. The Service is not affiliated with, endorsed or sponsored by the platforms whose accounts, keys or services it sells (for example Discord, Steam, Epic Games, Rockstar Games, EA, Spotify or Netflix). All trademarks belong to their respective owners.",
+      },
+      {
+        type: "paragraph",
+        text: "3.2. These platforms are governed by their own rules. We are not responsible for changes to their rules, features or availability, or for restrictions a platform applies to an account after it was delivered in working condition.",
+      },
     ],
   },
   {
-    title: "4. User responsibilities",
+    title: "4. Disclaimer of warranties and liability",
     content: [
-      "4.1. You agree to provide accurate information when placing an order and using the Service.",
-      "4.2. You must keep your account credentials and purchased access details secure.",
-      "4.3. You may not use the Service for unlawful activities, fraud, abuse or any activity that violates applicable third-party terms.",
-      "4.4. You must not attempt to interfere with the security, availability or proper functioning of the Service.",
+      {
+        type: "paragraph",
+        text: '4.1. The Service is provided "as is".',
+      },
+      {
+        type: "paragraph",
+        text: "4.2. We do not guarantee:",
+      },
+      {
+        type: "list",
+        items: [
+          "that the Service will meet your expectations;",
+          "that you will achieve any financial, commercial, gaming or other result;",
+          "uninterrupted and error-free operation of the Service.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "4.3. We are not liable for:",
+      },
+      {
+        type: "list",
+        items: [
+          "any direct or indirect losses, including lost profit;",
+          "the consequences of how you use purchased goods;",
+          "actions or omissions of third parties;",
+          "temporary technical failures and access restrictions.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "4.4. All decisions about how to use purchased goods and services are made by you independently and at your own risk.",
+      },
     ],
   },
   {
-    title: "5. Product information",
+    title: "5. Lawful use",
     content: [
-      "5.1. We make reasonable efforts to ensure that product descriptions and availability information are accurate.",
-      "5.2. Product features, availability and delivery methods may vary depending on the product and its supplier.",
-      "5.3. You should review all product information before completing your purchase.",
+      {
+        type: "paragraph",
+        text: "5.1. The Service is not intended to encourage, organise or facilitate unlawful activity.",
+      },
+      {
+        type: "paragraph",
+        text: "5.2. You agree to use the Service and purchased goods only in accordance with applicable law and the rules of third-party platforms.",
+      },
+      {
+        type: "paragraph",
+        text: "5.3. You are solely responsible for the lawfulness of your use of the goods and services of the Service.",
+      },
     ],
   },
   {
-    title: "6. Liability",
+    title: "6. Intellectual property",
     content: [
-      "6.1. The Service is provided on an available basis, subject to applicable law.",
-      "6.2. We are not responsible for losses caused by incorrect information supplied by the customer or improper use of purchased goods.",
-      "6.3. Nothing in this Agreement excludes liability where such exclusion is prohibited by applicable law.",
+      {
+        type: "paragraph",
+        text: "6.1. The content of the Service (texts, design, logo and images) is protected by intellectual property law.",
+      },
+      {
+        type: "paragraph",
+        text: "6.2. You may not copy, distribute, resell or otherwise use the content of the Service without permission from the rights holder.",
+      },
+      {
+        type: "paragraph",
+        text: "6.3. Infringement of intellectual property rights may result in restricted access to the Service without compensation.",
+      },
     ],
   },
   {
@@ -171,9 +222,18 @@ const sections: AgreementSection[] = [
   {
     title: "10. Changes to the Agreement",
     content: [
-      "10.1. We may amend this Agreement.",
-      "10.2. The current version of the Agreement is published on this page together with the date of its last update.",
-      "10.3. Continued use of the Service means you accept the updated terms.",
+      {
+        type: "paragraph",
+        text: "10.1. We may amend this Agreement.",
+      },
+      {
+        type: "paragraph",
+        text: "10.2. The current version of the Agreement is published on this page together with the date of its last update.",
+      },
+      {
+        type: "paragraph",
+        text: "10.3. Continued use of the Service means you accept the updated terms.",
+      },
     ],
   },
   {
@@ -182,9 +242,9 @@ const sections: AgreementSection[] = [
       {
         type: "paragraph",
         parts: [
-          "11.1. For any questions, contact our support via Mail ",
+          "11.1. For any questions, contact our support via Telegram ",
           {
-            text: "lusule",
+            text: "lusive",
             href: "https://youtube.com",
             external: true,
           },
@@ -250,16 +310,14 @@ function renderContentItem(item: ContentItem, index: number): React.ReactNode {
   return <p key={index}>{item.text}</p>
 }
 
-export default function TosDocument(): React.ReactElement {
+export default function UaDocument(): React.ReactElement {
   return (
     <main className="relative min-h-screen overflow-hidden px-4 py-5 text-white">
       {" "}
-      {/* Background glow */}{" "}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(13,61,119,0.18),_transparent_70%)]"
       />
-      {/* Background grid */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 opacity-20"

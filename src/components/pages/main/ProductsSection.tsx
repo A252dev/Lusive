@@ -1,3 +1,4 @@
+import Link from "next/link"
 import AccountIcon from "../../icons/main/products/AccountIcon"
 import AiIcon from "../../icons/main/products/AiIcon"
 import BoostingIcon from "../../icons/main/products/BoostingIcon "
@@ -24,6 +25,7 @@ let categories: {
   title: string
   color: string
   icon: React.ReactNode
+  link?: string
 }[] = [
   {
     id: 0,
@@ -154,20 +156,21 @@ export default async function ProductsSection() {
 
         <div className="flex gap-6 flex-wrap justify-center">
           {categories.map((category) => (
-            <div
+            <Link
               key={category.id}
               style={
                 {
                   "--category-color": category.color,
                 } as React.CSSProperties
               }
+              href={category.link ?? "/products"}
               className={`flex bg-[#09102c] flex-col justify-center group border border-[#151c36] hover:border-[var(--category-color)] items-center w-[256] h-[150] rounded-2xl cursor-pointer`}
             >
               {category.icon}
               <h5 className="text-2xl text-white font-[550] mt-4">
                 {category.title}
               </h5>
-            </div>
+            </Link>
           ))}
         </div>
       </section>

@@ -1,5 +1,5 @@
 import CategoryTitle from "@/src/components/ui/CategoryTitle"
-import TosDocument from "@/src/components/ui/documents/TosDocument"
+import UaDocument from "@/src/components/ui/documents/UaDocument"
 import ProductsImage from "@/src/components/ui/ProductsImage"
 
 export default async function UserAgreement() {
@@ -13,7 +13,7 @@ export default async function UserAgreement() {
           description="Please read these terms carefully before using the store."
         />
 
-        <TosDocument />
+        <UaDocument />
       </div>
     </>
   )
