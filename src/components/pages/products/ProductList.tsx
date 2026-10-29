@@ -1,5 +1,6 @@
 "use client"
 
+import Link from "next/link"
 import { useMemo, useState } from "react"
 
 const categories = [
@@ -116,9 +117,10 @@ export default function ProductList() {
 
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {filteredProducts.map((product) => (
-            <div
+            <Link
               key={product.id}
               className="group overflow-hidden rounded-xl border border-white/10 bg-[#0a1029] transition duration-300 hover:border-blue-500/60 cursor-pointer"
+              href={"/product"}
             >
               <div className="relative aspect-[1.65/1] overflow-hidden border-b border-cyan-400 bg-[#071a35]">
                 <img
@@ -143,7 +145,7 @@ export default function ProductList() {
                   </p>
                 </div>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </section>
