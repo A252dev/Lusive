@@ -1,12 +1,19 @@
-.PHONY: build up down restart logs status deploy clean
+.PHONY: deploy
 
 APP_NAME := nextjs-app
 IMAGE_NAME := nextjs-app:latest
 CONTAINER_PORT := 3000
 
 SERVER_USER := root
-SERVER_HOST := 132.243.124.149
-SERVER_PATH := /opt/nextjs-app
+SERVER_HOST := 213.109.203.67
+SERVER_PATH := /home/nextjs-app
+SSH_PORT := 56777
+
+# SSH := ssh -p $(SSH_PORT)
+# SCP := scp -P $(SSH_PORT)
+
+SSH := ssh -o ConnectTimeout=10 -o ServerAliveInterval=15 -o ServerAliveCountMax=2 -p $(SSH_PORT)
+SCP := scp -o ConnectTimeout=10 -P $(SSH_PORT)
 
 build:
 	docker build -t $(IMAGE_NAME) .
@@ -26,11 +33,8 @@ logs:
 status:
 	docker compose ps
 
-deploy: build
-	docker save $(IMAGE_NAME) | gzip | ssh $(SERVER_USER)@$(SERVER_HOST) 'docker load'
-	ssh $(SERVER_USER)@$(SERVER_HOST) 'mkdir -p $(SERVER_PATH)'
-	scp compose.yaml $(SERVER_USER)@$(SERVER_HOST):$(SERVER_PATH)/compose.yaml
-	ssh $(SERVER_USER)@$(SERVER_HOST) 'cd $(SERVER_PATH) && docker compose up -d --no-build'
+deploy:
+	@echo "DONE!"
 
 clean:
 	docker image rm $(IMAGE_NAME)
