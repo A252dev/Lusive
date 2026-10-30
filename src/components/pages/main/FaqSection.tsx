@@ -42,46 +42,54 @@ export default function FaqSection() {
   }
 
   return (
-    <>
-      <section className="flex max-w-[60%] mx-auto justify-between mb-15">
-        <div>
+    <section className="w-full max-w-300 mx-auto px-5 sm:px-8 mb-16 lg:mb-24">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
+        <div className="flex flex-col">
           <div className="text-start mb-2">
-            <h5 className="text-[#1EB5FF] text-[18px]">Customer Reviews</h5>
-            <h4 className="text-white my-2 text-2xl font-semibold">
+            <h5 className="text-[#1EB5FF] text-base sm:text-lg">
+              Customer Reviews
+            </h5>
+
+            <h4 className="text-white my-2 text-2xl sm:text-3xl font-semibold">
               Got a question?
             </h4>
-            <p className="text-[#D4D4D8] text-[18px] mb-5">
+
+            <p className="text-[#D4D4D8] text-base sm:text-lg mb-5">
               We've got answers.
             </p>
           </div>
+
           <Image
             src={image}
             width={374}
             height={256}
-            alt="FAQ"
-            className="my-4"
+            alt="Customer support"
+            className="my-4 w-full max-w-[374px] h-auto object-contain"
+            sizes="(max-width: 1024px) 100vw, 374px"
           />
 
-          <div>
-            <p className="text-white text-[21px]">
+          <div className="mt-2">
+            <p className="text-white text-lg sm:text-[21px]">
               Our customer support is available 24/7
             </p>
-            <p className="text-white text-[17px] font-medium">
+
+            <p className="text-white text-sm sm:text-[17px] font-medium mt-1">
               Average answer time:{" "}
               <span className="text-[#0085FF]">10 minutes</span>
             </p>
 
-            <div className="flex mt-5">
+            <div className="flex flex-col sm:flex-row gap-3 mt-5">
               <Link
-                className="border border-[#0085FF] flex items-center text-[#0085ff] text-[14px] py-2 px-4 rounded-2xl hover:bg-[#0085ff] hover:text-white duration-150"
+                className="border border-[#0085FF] flex items-center justify-center gap-2 text-[#0085ff] text-sm py-3 px-4 rounded-2xl hover:bg-[#0085ff] hover:text-white duration-150"
                 href="/discord"
                 target="_blank"
               >
                 <DiscordIcon />
                 Support Server
               </Link>
+
               <Link
-                className="border border-[#0085ff] flex items-center text-[#0085ff] text-[14px] py-2 px-4 rounded-2xl mx-5 hover:bg-[#0085ff] hover:text-white duration-150"
+                className="border border-[#0085ff] flex items-center justify-center gap-2 text-[#0085ff] text-sm py-3 px-4 rounded-2xl hover:bg-[#0085ff] hover:text-white duration-150"
                 href="/telegram"
                 target="_blank"
               >
@@ -92,8 +100,8 @@ export default function FaqSection() {
           </div>
         </div>
 
-        <div className="ml-30">
-          <div className="w-full max-w-156 rounded-xl border border-[#1b2540] bg-[#0a112c] px-6 sm:px-6">
+        <div className="w-full lg:pt-2">
+          <div className="w-full rounded-xl border border-[#1b2540] bg-[#0a112c] px-4 sm:px-6">
             {faqs.map((faq, index) => {
               const isOpen = openIndex === index
 
@@ -109,12 +117,13 @@ export default function FaqSection() {
                     onClick={() => toggleFAQ(index)}
                     aria-expanded={isOpen}
                     aria-controls={`faq-answer-${index}`}
-                    className="group flex w-full items-center justify-between gap-4 py-[17px] text-left cursor-pointer"
+                    className="group flex w-full items-center justify-between gap-3 py-5 text-left cursor-pointer"
                   >
-                    <span className="flex items-center gap-[7px] text-[17px] font-semibold tracking-[-0.3px] text-[#f4f6ff] transition-colors group-hover:text-[#0085FF] duration-150">
-                      <span className="text-[20px] leading-none">
+                    <span className="flex items-center gap-2 text-sm sm:text-[17px] font-semibold tracking-[-0.3px] text-[#f4f6ff] transition-colors group-hover:text-[#0085FF] duration-150">
+                      <span className="text-lg sm:text-xl leading-none shrink-0">
                         {faq.icon}
                       </span>
+
                       {faq.question}
                     </span>
 
@@ -144,7 +153,7 @@ export default function FaqSection() {
                     aria-hidden={!isOpen}
                   >
                     <div className="overflow-hidden">
-                      <p className="pb-[15px] pr-2 text-[14px] leading-[24px] tracking-[0.05px] text-[#c5d0e8]">
+                      <p className="pb-4 pr-2 text-[13px] sm:text-sm leading-6 tracking-[0.05px] text-[#c5d0e8]">
                         {faq.answer}
                       </p>
                     </div>
@@ -154,7 +163,7 @@ export default function FaqSection() {
             })}
           </div>
         </div>
-      </section>
-    </>
+      </div>
+    </section>
   )
 }
