@@ -12,7 +12,6 @@ SSH_PORT := 56777
 SSH_TARGET := $(SERVER_USER)@$(SERVER_HOST)
 SSH := ssh -p $(SSH_PORT)
 
-# SSH := ssh $(SERVER_USER)@$(SERVER_HOST) -p $(SSH_PORT)
 RSYNC_SSH := ssh -p $(SSH_PORT)
 
 install:
