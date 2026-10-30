@@ -260,9 +260,9 @@ const sections: AgreementSection[] = [
 const documents: DocumentLink[] = [
   { label: "Contacts", href: "/contacts" },
   { label: "Pricing", href: "/pricing" },
-  { label: "User Agreement", href: "/user-agreement", active: true },
-  { label: "Privacy Policy", href: "/privacy-policy" },
-  { label: "Refund Policy", href: "/refund-policy" },
+  { label: "User Agreement", href: "/user_agreement", active: true },
+  { label: "Privacy Policy", href: "/privacy_policy" },
+  { label: "Refund Policy", href: "/refund_policy" },
 ]
 
 function renderParts(parts: TextPart[]): React.ReactNode[] {
