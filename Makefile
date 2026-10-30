@@ -1,4 +1,4 @@
-.PHONY: deploy
+.PHONY: install build docker-build deploy
 
 APP_NAME := nextjs-app
 IMAGE_NAME := nextjs-app:latest
@@ -9,32 +9,27 @@ SERVER_HOST := 213.109.203.67
 SERVER_PATH := /home/nextjs-app
 SSH_PORT := 56777
 
-# SSH := ssh -p $(SSH_PORT)
-# SCP := scp -P $(SSH_PORT)
+SSH_TARGET := $(SERVER_USER)@$(SERVER_HOST)
+SSH := ssh -p $(SSH_PORT)
 
-SSH := ssh -o ConnectTimeout=10 -o ServerAliveInterval=15 -o ServerAliveCountMax=2 -p $(SSH_PORT)
-SCP := scp -o ConnectTimeout=10 -P $(SSH_PORT)
+# SSH := ssh $(SERVER_USER)@$(SERVER_HOST) -p $(SSH_PORT)
+RSYNC_SSH := ssh -p $(SSH_PORT)
+
+install:
+	npm ci
 
 build:
-	docker build -t $(IMAGE_NAME) .
- 
-up:
-	docker compose up -d --build
+	npm run build
 
-down:
-	docker compose down
-
-restart:
-	docker compose restart
-
-logs:
-	docker compose logs -f nextjs
-
-status:
-	docker compose ps
+docker-build:
+	docker build -t nextjs-app:latest .
 
 deploy:
-	@echo "DONE!"
+	$(SSH) $(SSH_TARGET) "mkdir -p $(SERVER_PATH)"
 
-clean:
-	docker image rm $(IMAGE_NAME)
+	rsync -avz \
+		-e "$(RSYNC_SSH)" \
+		./ $(SSH_TARGET):$(SERVER_PATH)/
+
+	$(SSH) $(SSH_TARGET) \
+		"cd $(SERVER_PATH) && docker compose up -d --build"
