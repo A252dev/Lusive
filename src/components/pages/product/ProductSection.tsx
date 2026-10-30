@@ -1,5 +1,6 @@
 "use client"
 
+import Link from "next/link"
 import React, { useState } from "react"
 
 const accountTypes = [
@@ -41,9 +42,17 @@ export default function ProductSection() {
       <section className="min-h-screen text-white px-4 py-10 md:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="rounded-2xl border border-white/10 bg-[#080e20]/90 p-5 shadow-2xl md:p-8">
-            <h1 className="mb-7 text-2xl font-semibold tracking-tight">
-              Discord Accounts
-            </h1>
+            <div className="flex justify-between mb-7">
+              <h1 className="text-2xl font-semibold tracking-tight">
+                Discord Accounts
+              </h1>
+              <Link
+                href={"/products"}
+                className="flex items-center text-xs font-medium uppercase text-[#0085ff] hover:text-[#0865c5] duration-150"
+              >
+                Back
+              </Link>
+            </div>
 
             <div className="grid grid-cols-1 gap-6 lg:grid-cols-[0.85fr_1.15fr]">
               <div className="rounded-xl border border-white/5 bg-[#080e20] p-5">
