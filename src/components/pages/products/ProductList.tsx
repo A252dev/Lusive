@@ -290,7 +290,7 @@ export default function ProductList() {
           {filteredProducts.map((product) => (
             <Link
               key={product.id}
-              href={`/product/${product.id}`}
+              href={`/product`} // `/product/${product.id}`
               className="group overflow-hidden rounded-xl border border-white/10 bg-[#0a1029] transition duration-300 hover:border-blue-500/60 hover:-translate-y-1"
             >
               <div className="relative aspect-[1.65/1] overflow-hidden border-b border-cyan-400/40 bg-[#071a35]">
