@@ -8,3 +8,9 @@
   --font-conthrax: var(--font-conthrax);
   --font-afacad: var(--font-afacad);
 }
+
+@layer components {
+  .footer-link {
+    @apply text-[14px] text-[#fffc] hover:text-white duration-150 my-1;
+  }
+}
