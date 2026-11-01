@@ -17,9 +17,9 @@ export default function WelcomeSection() {
       <Hero />
 
       <div className="flex flex-col w-full max-w-300 mx-auto px-5 sm:px-8">
-        <section className="flex flex-col lg:flex-row items-center justify-between gap-10 lg:gap-6 py-10 lg:py-16">
+        <section className="flex flex-col lg:flex-row items-start justify-between gap-10 lg:gap-6 pt-8 lg:pt-8">
           <div className="flex flex-col w-full lg:w-1/2">
-            <h4 className="text-white text-4xl sm:text-5xl lg:text-5xl xl:text-6xl leading-tight font-[550]">
+            <h4 className="text-white text-4xl sm:text-5xl lg:text-5xl xl:text-5xl leading-tight font-[550]">
               Looking for <br />
               <span className="text-[#0085FF]">
                 <TypingText />

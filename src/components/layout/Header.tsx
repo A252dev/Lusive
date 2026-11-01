@@ -14,7 +14,11 @@ export default function Header() {
   return (
     <header className="w-full mx-auto max-w-300 px-4 sm:px-6 py-6">
       <div className="flex items-center justify-between">
-        <Link className="flex items-center shrink-0" href={"/"}>
+        <Link
+          className="flex items-center shrink-0"
+          href={"/"}
+          onClick={() => setIsOpen(false)}
+        >
           <Image src={logo} alt="Logo" width={54} height={36} />
           <span className="text-white font-conthrax text-2xl sm:text-4xl mx-2 sm:mx-4">
             LUSIVE
@@ -22,7 +26,7 @@ export default function Header() {
         </Link>
 
         <div className="hidden lg:block">
-          <Navbar />
+          <Navbar onLinkClick={() => setIsOpen(false)} />
         </div>
 
         <div className="hidden lg:flex items-center">
@@ -37,6 +41,7 @@ export default function Header() {
           <Link
             href="/dashboard"
             className="bg-[#0085ff] flex items-center text-white text-sm py-2 px-4 rounded-2xl ml-3 hover:bg-[#0865c5] duration-150"
+            onClick={() => setIsOpen(false)}
           >
             <DashboardIcon />
             Dashboard
@@ -83,7 +88,7 @@ export default function Header() {
 
       {isOpen && (
         <div className="lg:hidden flex flex-col items-center gap-5 mt-6 py-6 border-t border-gray-700">
-          <Navbar />
+          <Navbar onLinkClick={() => setIsOpen(false)} />
 
           <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
             {/* <Link
